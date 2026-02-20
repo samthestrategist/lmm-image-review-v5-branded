@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LMM Image Review — V5 Branded (Feb 19, 2026)</title>
+    <style>
+        body { font-family: system-ui; max-width: 1400px; margin: 0 auto; padding: 20px; background: #f5f5f5; }
+        h1 { color: #333; border-bottom: 3px solid #B85C38; padding-bottom: 10px; }
+        h2 { color: #B85C38; margin-top: 40px; }
+        .product-section { background: white; padding: 20px; margin: 20px 0; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        .image-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin: 20px 0; }
+        .image-card { border: 1px solid #ddd; border-radius: 4px; overflow: hidden; background: white; }
+        .image-card img { width: 100%; display: block; }
+        .image-card .label { padding: 10px; background: #f9f9f9; font-size: 14px; font-weight: 500; }
+        .timestamp { color: #666; font-size: 12px; margin-top: 4px; }
+        .status { display: inline-block; padding: 4px 8px; border-radius: 4px; font-size: 12px; font-weight: 600; }
+        .status.v5 { background: #28a745; color: white; }
+        .summary { background: #d4edda; border: 1px solid #28a745; padding: 15px; border-radius: 4px; margin: 20px 0; }
+        .preprocessing { background: #fff3cd; border: 1px solid #ffc107; padding: 15px; border-radius: 4px; margin: 20px 0; }
+        code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; font-size: 13px; }
+    </style>
+</head>
+<body>
+    <h1>🖼️ LMM Image Review — V5 Branded (Preprocessing System)</h1>
+    
+    <div class="summary">
+        <strong>✅ V5 BRANDED GENERATION COMPLETE</strong><br>
+        <strong>Date:</strong> February 19, 2026 @ 6:15-6:17 PM PST<br>
+        <strong>Total Images:</strong> 15 (5 GRM + 5 CRC + 5 LRC)<br>
+        <strong>Model:</strong> gemini-2.5-flash-image<br>
+        <strong>Major Change:</strong> New preprocessing system eliminates supplier text bleed
+    </div>
+
+    <div class="preprocessing">
+        <strong>🔧 NEW PREPROCESSING PIPELINE</strong><br><br>
+        <strong>Problem Solved:</strong> Supplier reference photos contained original branding. Gemini replicated that text instead of LMM branding.<br><br>
+        <strong>Solution:</strong> 3-step preprocessing before generation:<br>
+        1️⃣ <strong>Remove Text:</strong> Strip all supplier branding/text from reference<br>
+        2️⃣ <strong>White Background:</strong> Clean product on pure white #FFFFFF<br>
+        3️⃣ <strong>Add LMM Branding:</strong> Add "Product Name by Little Miss Mineral" label<br><br>
+        <strong>Result:</strong> Generated images now replicate <em>LMM-branded</em> reference, not supplier's original branding.
+    </div>
+
+    <div class="product-section">
+        <h2>Glow Reset Mask (LED Device) — 5 Images <span class="status v5">V5 BRANDED</span></h2>
+        <p><strong>Preprocessing:</strong> Text removed → White background (no branding added — devices don't get labels)</p>
+        <p><strong>Reference used:</strong> <code>supplier_white_bg.png</code> (clean, text-free LED mask)</p>
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="images-grm/CDN_HERO_FRONT.png" alt="GRM Hero Front">
+                <div class="label">
+                    CDN_HERO_FRONT.png
+                    <div class="timestamp">996KB | Feb 19 18:15</div>
+                </div>
+            </div>
+            <div class="image-card">
+                <img src="images-grm/CDN_HERO_ANGLE.png" alt="GRM Hero Angle">
+                <div class="label">
+                    CDN_HERO_ANGLE.png
+                    <div class="timestamp">1.0M | Feb 19 18:15</div>
+                </div>
+            </div>
+            <div class="image-card">
+                <img src="images-grm/CDN_BUNDLE_3.png" alt="GRM Bundle 3">
+                <div class="label">
+                    CDN_BUNDLE_3.png
+                    <div class="timestamp">1.2M | Feb 19 18:16</div>
+                </div>
+            </div>
+            <div class="image-card">
+                <img src="images-grm/CDN_LIFESTYLE_1.png" alt="GRM Lifestyle">
+                <div class="label">
+                    CDN_LIFESTYLE_1.png
+                    <div class="timestamp">1.4M | Feb 19 18:16</div>
+                </div>
+            </div>
+            <div class="image-card">
+                <img src="images-grm/CDN_AD_OVERLAY.png" alt="GRM Ad Overlay">
+                <div class="label">
+                    CDN_AD_OVERLAY.png
+                    <div class="timestamp">1.4M | Feb 19 18:16</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="product-section">
+        <h2>Centella Restore Cream — 5 Images <span class="status v5">V5 BRANDED</span></h2>
+        <p><strong>Preprocessing:</strong> Text removed → White background → "Centella Restore Cream by Little Miss Mineral" added</p>
+        <p><strong>Reference used:</strong> <code>supplier_branded.png</code> (LMM terracotta/cream branding)</p>
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="images-crc/CDN_HERO_FRONT.png" alt="CRC Hero Front">
+                <div class="label">
+                    CDN_HERO_FRONT.png
+                    <div class="timestamp">1.3M | Feb 19 18:16</div>
+                </div>
+            </div>
+            <div class="image-card">
+                <img src="images-crc/CDN_HERO_ANGLE.png" alt="CRC Hero Angle">
+                <div class="label">
+                    CDN_HERO_ANGLE.png
+                    <div class="timestamp">1.4M | Feb 19 18:16</div>
+                </div>
+            </div>
+            <div class="image-card">
+                <img src="images-crc/CDN_BUNDLE_3.png" alt="CRC Bundle 3">
+                <div class="label">
+                    CDN_BUNDLE_3.png
+                    <div class="timestamp">1.3M | Feb 19 18:16</div>
+                </div>
+            </div>
+            <div class="image-card">
+                <img src="images-crc/CDN_LIFESTYLE_1.png" alt="CRC Lifestyle">
+                <div class="label">
+                    CDN_LIFESTYLE_1.png
+                    <div class="timestamp">1.5M | Feb 19 18:16</div>
+                </div>
+            </div>
+            <div class="image-card">
+                <img src="images-crc/CDN_AD_OVERLAY.png" alt="CRC Ad Overlay">
+                <div class="label">
+                    CDN_AD_OVERLAY.png
+                    <div class="timestamp">1.4M | Feb 19 18:17</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="product-section">
+        <h2>Lift Reset Cream — 5 Images <span class="status v5">V5 BRANDED</span></h2>
+        <p><strong>Preprocessing:</strong> Text removed → White background → "Lift Reset Cream by Little Miss Mineral" added</p>
+        <p><strong>Reference used:</strong> <code>supplier_branded.png</code> (LMM purple gradient/rose-gold)</p>
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="images-lrc/CDN_HERO_FRONT.png" alt="LRC Hero Front">
+                <div class="label">
+                    CDN_HERO_FRONT.png
+                    <div class="timestamp">1.0M | Feb 19 18:17</div>
+                </div>
+            </div>
+            <div class="image-card">
+                <img src="images-lrc/CDN_HERO_ANGLE.png" alt="LRC Hero Angle">
+                <div class="label">
+                    CDN_HERO_ANGLE.png
+                    <div class="timestamp">1.1M | Feb 19 18:17</div>
+                </div>
+            </div>
+            <div class="image-card">
+                <img src="images-lrc/CDN_BUNDLE_3.png" alt="LRC Bundle 3">
+                <div class="label">
+                    CDN_BUNDLE_3.png
+                    <div class="timestamp">1.2M | Feb 19 18:17</div>
+                </div>
+            </div>
+            <div class="image-card">
+                <img src="images-lrc/CDN_LIFESTYLE_1.png" alt="LRC Lifestyle">
+                <div class="label">
+                    CDN_LIFESTYLE_1.png
+                    <div class="timestamp">1.5M | Feb 19 18:17</div>
+                </div>
+            </div>
+            <div class="image-card">
+                <img src="images-lrc/CDN_AD_OVERLAY.png" alt="LRC Ad Overlay">
+                <div class="label">
+                    CDN_AD_OVERLAY.png
+                    <div class="timestamp">1.5M | Feb 19 18:17</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
